@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Detalhes do projeto Ato2 EMI Compat - Lucas Oliveira">
+    <title>Projeto: Ato2 EMI Compat - Lucas Oliveira</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--1"></div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <header>
+        <div class="container">
+            <a href="../index.html" class="logo">&lt;<b>lucas</b> /&gt;</a>
+            <button class="hamburger-button" aria-label="Abrir menu" aria-expanded="false">
+                <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+            </button>
+            <div class="navigation-wrapper">
+                <nav class="main-nav">
+                    <a href="../index.html" data-i18n="nav.inicio">Início</a>
+                    <a href="../projetos.html" data-i18n="nav.projetos">Projetos</a>
+                    <a href="../criativo.html" data-i18n="nav.criativo">Criativo</a>
+
+                    <a href="../sobre.html" data-i18n="nav.sobre">Sobre Mim</a>
+                </nav>
+                <div class="language-selector header-language-selector">
+                    <select id="language-select">
+                        <option value="pt">PT-BR</option>
+                        <option value="en">Eng</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <div class="project-detail-hero">
+                <div class="crumb"><a href="../projetos.html" data-i18n="btn.back">Voltar aos Projetos</a></div>
+                <h1>Ato2 EMI Compat</h1>
+                <p class="subtitle">Addon cliente que faz ponte entre centenas de tipos de receita de mods e o EMI, para que nenhuma receita apareça quebrada em modpacks grandes.</p>
+                <div class="detail-hero-meta"><span>Java</span><span>NeoForge 1.21.1</span><span>EMI</span><span>Mixins</span></div>
+            </div>
+            <div class="project-detail-hero-img"><img src="../img/ato2emi.svg" alt="Ato2 EMI Compat"></div>
+
+            <div class="detail-layout">
+                <article class="detail-article">
+                    <h2>Visão Geral</h2><p>Em modpacks com centenas de mods, cada um registra suas receitas do seu jeito. O EMI (o visualizador de receitas in-game) não reconhece todos esses formatos, então receitas somem ou quebram. Este addon traduz esses formatos para o EMI, sem exigir que cada mod seja alterado.</p><h2>Funcionalidades</h2><ul><li>Ponte de compatibilidade para tipos de receita de vários mods</li><li>Addon cliente-only, sem exigir mudanças no servidor</li><li>Integração com a API do EMI para registro de categorias</li><li>Foco em modpacks grandes e pesados</li></ul></article>
+                <aside class="detail-sidebar">
+                    <div class="detail-card">
+                        <h4>Ficha técnica</h4>
+                        <ul><li><span>Tipo</span><span>Game Dev / Addon</span></li><li><span>Linguagem</span><span>Java 21</span></li><li><span>Plataforma</span><span>NeoForge 1.21.1</span></li><li><span>Alvo</span><span>EMI</span></li><li><span>Técnica</span><span>Mixins</span></li></ul>
+                    </div>
+                    <div class="detail-card">
+                        <h4>Links</h4>
+                        <div class="detail-actions"></div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="container footer-content">
+            <p data-i18n="footer.copyright">&copy; <span id="current-year">2026</span> Lucas Oliveira. Todos os direitos reservados.</p>
+            <div class="footer-links"><a href="../index.html" data-i18n="nav.inicio">Início</a><a href="../projetos.html" data-i18n="nav.projetos">Projetos</a><a href="../sobre.html" data-i18n="nav.sobre">Sobre</a></div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/i18next/21.9.1/i18next.min.js"></script>
+    <script src="../script.js"></script>
+</body>
+</html>
